@@ -119,7 +119,7 @@ let angle = 0;
 function frame(){
     clear();
     // dz += 10*dt;
-    angle += Math.PI*dt;
+    angle += Math.PI*0.5*dt;
 
     // for(const v of vertices){
     //     point(screen_convert(project(translate_z(rotate_xz(v, angle), dz))));
